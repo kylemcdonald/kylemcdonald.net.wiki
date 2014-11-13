@@ -5,6 +5,7 @@
 ### 2014
 
 * _Light Leaks_ at [La Gaîté lyrique](http://gaite-lyrique.net/en). Paris, France.
+* _Untitled Digital Art (Augmented Hand Series)_ with Golan Levin and Chris Sugrue at Cinekid Festival. Amsterdam, Netherlands.
 
 ### 2013
 
