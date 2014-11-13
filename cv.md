@@ -2,6 +2,10 @@
 
 ## Exhibitions
 
+### 2014
+
+* _Light Leaks_ at [La Gaîté lyrique](http://gaite-lyrique.net/en). Paris, France.
+
 ### 2013
 
 * [CLICK Festival](http://clickfestival.dk/program-2013%20/light-leaks), _[Light Leaks](https://vimeo.com/66167082)_. Elsinore, Denmark.
@@ -9,6 +13,7 @@
 * [See Yourself Sensing](http://www.sjsu.edu/art/events/openings/). San Jose State University, California.
 * [NODE Festival Exhibition: The Rules](http://node.vvvv.org/), _[ExR3](https://vimeo.com/60042933)_. Frankfurt, Germany.
 * _Blind Self Portrait_ at FITC. Toronto, Canada.
+* [Sharing Faces](https://vimeo.com/96549043) at [APAP](http://apap.or.kr/sharing_faces) in Anyang, Korea and YCAM in Yamaguchi, Japan.
 
 ### 2012
 
@@ -48,6 +53,19 @@
 * Electronic Language International Festival (FILE). São Paulo, Brazil
 
 ## Residencies, Lectures and Workshops
+
+### 2014
+
+* [Spotify Media artist in residence](http://spotify.com/us/arts/). Manhattan, New York.
+* _The Manual: How to have a viral hit the easy way_ at [Eyeo Festival](http://eyeofestival.com/). Minneapolis, Minnesota.
+* _The Manual: How to have a viral hit the easy way_ at [CLICK Festival](http://clickfestival.dk/). Elsinore, Denmark.
+* _Glitch_ workshop at [CLICK Festival](http://clickfestival.dk/). Elsinore, Denmark.
+* [Resonate Festival](http://www.creativeapplications.net/can_labs/transcranial/), with Daito Manabe and Klaus Obermaier. Belgrade, Serbia.
+* [Digital Data Privacy](http://www.garysguide.com/events/xlnm0lm/Digital-Data-Privacy-and-What-It-Means-for-Your-Brand) by Helen Mills and Contagious. Manhattan, New York. 
+* _Hacking Surveillance Culture_ panel with Heather Dewey-Hagborg, Adam Harvey, Colin Nagy at Internet Week New York. Manhattan, New York.
+* [Hacking Surveillance Culture](http://schedule.sxsw.com/2014/events/event_IAP25422) panel with Heather Dewey-Hagborg, Adam Harvey, Colin Nagy at SXSW. Austin, Texas.
+* _Social Hacking_ workshop at [GAFFTA](http://grayarea.org/) with Lauren McCarthy
+* [Autodesk/Instructables artist in residence](http://www.autodesk.com/artist-in-residence/home). San Francisco, California.
 
 ### 2013
 
@@ -114,7 +132,7 @@
 
 ### 2012
 
-* [artsec](https://groups.google.com/forum/?fromgroups#!forum/artsec) meetup and mailing list (ongoing)
+* Started the [artsec](https://groups.google.com/forum/?fromgroups#!forum/artsec) meetup and mailing list (ongoing)
 * [Mother](http://www.flickr.com/photos/kylemcdonald/sets/72157630940848962/) with Inmi Lee.
 * [ScratchML](http://fffff.at/scratch-markup-language-sml/) at Art Hack Day Scholes.
 
@@ -154,6 +172,7 @@
 
 ## Commissions
 
+* _[Social Soul](https://vimeo.com/90547410)_ with Lauren McCarthy and MKG for Delta Airlines at TED 2014, Vancouver. (2014)
 * _[Roseheading](http://www.thebeautybehindit.com/compute/)_ for [XO Communications](http://www.xo.com/) (2013)
 * _[Missing](http://www.youtube.com/watch?v=bFXJa_1_bHg)_ for [Sonos](www.sonos.com), at Sonos Studio, Los Angeles. (2012)
 * Interactive face-controlled musical interface with Zach Lieberman for [rdio](http://rdio.com/) at SXSW. Austin, Texas. (2013)
@@ -189,6 +208,10 @@
 
 ## Performance
 
+### 2014
+
+* [Transcranial](http://www.creativeapplications.net/can_labs/transcranial/) with Klaus Obermaier and Daito Manabe, at Resonate Festival.
+
 ### 2010
 
 * Experimental live visuals for TOKiMONSTA at VIA PGH 2010
@@ -213,9 +236,10 @@
 
 ## Teaching and Education
 
-* Teaching Glitch at ITP, NYU (2012)
+* Co-teaching Appropriating Interaction Technologies at ITP, NYU (2013, 2014) with Lauren McCarthy
+* Co-teaching Glitch at ITP, NYU (2012) with Jeremiah Johnson
 * Teaching Appropriating New Technologies at ITP, NYU (2012)
-* Teaching 3d Scanning and Visualization at ITP, NYU (2011, 2012)
+* Co-teaching 3d Scanning and Visualization at ITP, NYU (2011, 2012) with Zach Lieberman
 * MFA in Electronic Arts at Rensselaer Polytechnic Institute (2007-2008)
 * Teaching assistant for Media Studio: Imaging at Rensselaer Polytechnic Institute (2007-2008)
 * BS in Philosophy & Computer Science at Rensselaer Polytechnic Institute (2003-2007)
