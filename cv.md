@@ -5,6 +5,7 @@
 ### 2014
 
 * _Light Leaks_ at [La Gaîté lyrique](http://gaite-lyrique.net/en). Paris, France.
+* _Liberator Variations: The Englishman_ in [Like Jacking](http://fffff.at/like-jacking/) F.A.T. Lab show. Aix-en-Provence, France.
 * _Untitled Digital Art (Augmented Hand Series)_ with Golan Levin and Chris Sugrue at Cinekid Festival. Amsterdam, Netherlands.
 
 ### 2013
