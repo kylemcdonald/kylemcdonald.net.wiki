@@ -2,6 +2,32 @@
 
 ## Exhibitions
 
+### 2017
+
+* _Light Leaks_ at BLACK Festival. NYC, USA.
+* _Exhausting a Crowd_ at Birmingham Open Media. Birmingham, UK.
+
+### 2016
+
+* _Exhausting a Crowd_ at [VI Biennial of Contemporary Art by ONCE Foundation](http://bienal.fundaciononce.es/sites/default/files/catalogo_vi_bienal_once_accesible_n.pdf). Madrid, Spain.
+* _Exhausting a Crowd_ at [Premiers Plans Festival](http://lairnumerique.strikingly.com/). Angers, France.
+* _Exhausting a Crowd_ at [Overkill Festival](https://2016.theoverkill.nl/en/kunst/kyle-mcdonald-exhausting-a-crowd/). Enschede, Netherlands.
+* _How We Act Together_ at [Schirn Kunsthalle Frankfurt](http://www.schirn.de/). Frankfurt, Germany.
+* _Wifi Whisperer_ at [Moogfest](http://www.moogfest.com/). Durham, USA.
+* _Wifi Whisperer_ at [IDFA DocLab](https://www.doclab.org/). Amsterdam, Netherlands.
+* _Sharing Faces_ at [Festival Accès)s(](https://acces-s.org/). Pau, France.
+* _Sharing Faces_ at [Wild Bunch Festival](https://twitter.com/kcimc/status/766874796512587776). Yamaguchi, Japan.
+* _Social Soul_ at [Onassis Cultural Center](https://www.aec.at/aeblog/en/2016/11/09/hybrids/). Athens, Greece.
+
+### 2015
+
+* _Light Leaks_ at Scopitone Festival. Nantes, France.
+* _Exhausting a Crowd_ at IDFA DocLab. Amsterdam, Netherlands.
+* _Exhausting a Crowd_ for Victoria & Albert Museum. London, UK.
+* _Highsight_ at Cinekid Festival, Amsterdam, Netherlands.
+* _Highsight_ at STRP Festival, Eindhoven, Netherlands.
+* _Exhausting a Crowd_ at Victoria & Albert Museum, London, UK.
+
 ### 2014
 
 * _Light Leaks_ at [La Gaîté lyrique](http://gaite-lyrique.net/en). Paris, France.
@@ -15,7 +41,8 @@
 * [See Yourself Sensing](http://www.sjsu.edu/art/events/openings/). San Jose State University, California.
 * [NODE Festival Exhibition: The Rules](http://node.vvvv.org/), _[ExR3](https://vimeo.com/60042933)_. Frankfurt, Germany.
 * _Blind Self Portrait_ at FITC. Toronto, Canada.
-* [Sharing Faces](https://vimeo.com/96549043) at [APAP](http://apap.or.kr/sharing_faces) in Anyang, Korea and YCAM in Yamaguchi, Japan.
+* _[Sharing Faces](https://vimeo.com/96549043)_ at [APAP](http://apap.or.kr/sharing_faces) in Anyang, Korea and YCAM in Yamaguchi, Japan.
+* _Conversnitch_ with Brian House for [PRISM Breakup](http://prismbreakup.org/) at Eyebeam Center for Art and Technology. NYC, USA.
 
 ### 2012
 
@@ -24,9 +51,9 @@
 * _Blind Self Portrait_ at [Halifax Digital](http://halifaxpopexplosion.com). Halifax, Canada.
 * _Blind Self Portrait_ for [Slap Dash: Installation and Demonstration](https://www.facebook.com/events/419238798116673/) at [Launchpad](https://www.facebook.com/pages/LaunchPad/289165126884). Brooklyn, New York.
 * _Blind Self Portrait_ for [Interactive Show 2012](http://wiki.nycresistor.com/wiki/NYCR_2012_The_Interactive_Show) at [NYC Resistor](https://wiki.nycresistor.com/). Brooklyn, New York.
-* [Fair Exchange](http://eyebeam.org/events/bookstore-fair-exchange). Eyebeam Center for Art and Technology, New York City.
-* [Wired Frames](http://eyebeam.org/events/exhibition-wired-frames).  Eyebeam Center for Art and Technology, New York City.
-* [Videogame mythologies](http://playtime.ailleurs.ch/en/exposition/bodies-and-minds/). Maison d’Ailleurs. Yverdon-les-Bains, Swizterland.
+* _People Staring at Computers_ at [Fair Exchange](http://eyebeam.org/events/bookstore-fair-exchange). Eyebeam Center for Art and Technology, New York City.
+* _Faces_ with Arturo Castro for [Wired Frames](http://eyebeam.org/events/exhibition-wired-frames).  Eyebeam Center for Art and Technology, New York City.
+* _Faces_ with Arturo Castro for [Videogame mythologies](http://playtime.ailleurs.ch/en/exposition/bodies-and-minds/). Maison d’Ailleurs. Yverdon-les-Bains, Swizterland.
 * _[Eyeshine](https://vimeo.com/51117889)_ with Golan Levin at AI-Plus. [National Taiwan Museum of Fine Arts](http://www.ntmofa.gov.tw/english/), Taiwan.
 
 ### 2011
@@ -55,6 +82,15 @@
 * Electronic Language International Festival (FILE). São Paulo, Brazil
 
 ## Residencies, Lectures and Workshops
+
+### 2016
+
+* Machine learning residency at [Rhizomatiks](https://rhizomatiks.com/). Tokyo, Japan.
+* Two-day machine learning workshop at [Rhizomatiks](https://rhizomatiks.com/) with Yusuke Tomoto. Tokyo, Japan.
+* Computer vision workshop at Stereolux Lab. Nantes, France.
+* _[A Return to Machine Learning](https://www.youtube.com/watch?v=POrPIABj2MI)_ at OpenVis Conf. Boston, USA.
+* _[Weird Intelligence](https://vimeo.com/178236531)_ closing keynote at Eyeo Festival. Minneapolis, USA.
+* _Weird Intelligence_ at [Creativities Unfold](http://www.cu-tcdc.com/). Bangkok, Thailand.
 
 ### 2014
 
@@ -132,6 +168,12 @@
 
 ## Collaboration and Affiliations
 
+### 2016
+
+* [Bird Sounds](https://experiments.withgoogle.com/ai/bird-sounds) with the Google Creative Lab and [Cornell Lab of Ornithology](http://www.birds.cornell.edu/)
+* [Infinite Drum Machine](https://experiments.withgoogle.com/ai/drum-machine) with Google Creative Lab.
+* [Terrapattern](http://www.terrapattern.com/) with David Newbury, Golan Levin, et al.
+
 ### 2012
 
 * Started the [artsec](https://groups.google.com/forum/?fromgroups#!forum/artsec) meetup and mailing list (ongoing)
@@ -174,6 +216,13 @@
 
 ## Commissions
 
+* _[Exhausting a Crowd](http://exhaustingacrowd.com/birmingham)_ for Birmingham Open Media, Birmingham, UK. (2017)
+* _Wifi Whisperer_ for [Moogfest](http://www.moogfest.com/) and [IDFA DocLab](https://www.doclab.org/). (2016)
+* _[Social Galaxy](https://www.youtube.com/watch?v=ppOw_JAlk4k)_ with Black Egg for Samsung 837. NYC, USA. (2016)
+* _[How We Act Together](https://hwat.schirn.de/)_ by [Schirn Kunsthalle Frankfurt](http://www.schirn.de/) (2016)
+* _[Exhausting a Crowd](http://exhaustingacrowd.com/netherlands)_ co-sponsored by IDFA DocLab, Brakke Grond and _V2. (2015)
+* _[Exhausting a Crowd](http://exhaustingacrowd.com/london)_ for Victoria & Albert Museum, London, UK. (2015)
+* _[Highsight](https://vimeo.com/144061990)_ with Ranjit Bhatnagar, co-sponsored by STRP Festival and Cinekid Festival (2015)
 * _[Social Soul](https://vimeo.com/90547410)_ with Lauren McCarthy and MKG for Delta Airlines at TED 2014, Vancouver. (2014)
 * _[Roseheading](http://www.thebeautybehindit.com/compute/)_ for [XO Communications](http://www.xo.com/) (2013)
 * _[Missing](http://www.youtube.com/watch?v=bFXJa_1_bHg)_ for [Sonos](www.sonos.com), at Sonos Studio, Los Angeles. (2012)
@@ -184,6 +233,50 @@
 * Emerald Laminata sonification, for Christian Karl Jansen and Lutz Haufschild (2006)
 
 ## Press
+
+### 2016
+
+* [Meaningful Interactions](http://www.schirn.de/en/magazine/context/paolo_ruffino_how_we_act_together_mccarthy_mcdonald/), Schirn Mag
+* [The Simplest Forms of Communication](http://www.schirn.de/en/magazine/context/joanne_mcneil_how_we_act_together_mccarthy_mcdonald/), Schirn Mag
+* [Terrapattern is the first open-access visual search engine for satellite maps](https://www.theverge.com/2016/5/27/11796786/errapattern-visual-search-engine-satellite-maps), The Verge
+* [Terrapattern: Neural network visual search tool for satellite imagery](http://www.creativeapplications.net/processing/terrapattern-neural-network-visual-search-tool-for-satellite-imagery/), Creative Applications
+* [The Thrill of Terrapattern, a New Way to Search Satellite Imagery](https://www.theatlantic.com/technology/archive/2016/05/the-promise-of-terrapattern-the-visual-search-engine-for-satellite-imagery/484610/), The Atlantic
+* [Meet Terrapattern, Google Earth’s Missing Search Engine](https://www.newyorker.com/tech/elements/meet-terrapattern-google-earths-missing-search-engine), New Yorker
+* [This Website Lets You Find The Hidden Similarities In Big Cities](http://www.popsci.com/you-can-now-search-google-maps-by-matching-similar-landscapes), Popular Science
+* [Terrapattern is Like a Search Engine for Satellite Imagery](https://www.wired.com/2016/05/terrapattern-like-search-engine-satellite-imagery/), Wired
+
+### 2015
+
+* [The Augmented Hand Series: Playful, Dreamlike and Uncanny](http://www.creativeapplications.net/openframeworks/the-augmented-hand-series/), Creative Applications
+* [Caption the Lives of These Unwitting London Pedestrians](https://www.citylab.com/design/2015/06/caption-the-lives-of-these-unwitting-london-pedestrians/395018/), CityLab
+* [Watch 12 Hours of London’s Piccadilly Circus in Crowdsourced Surveillance Art](https://creators.vice.com/en_au/article/gvwdgx/watch-12-hours-of-londons-piccadilly-circus-in-crowdsourced-surveillance-art), Creators Project
+* [An Addictive Experiment in Annotating Footage from a London Street](https://hyperallergic.com/211950/an-addictive-experiment-in-annotating-footage-from-a-london-street/), Hyperallergic
+* [New App Lets Users Outsource Their Relationships](https://hyperallergic.com/177726/new-app-lets-users-outsource-their-relationships/), Hyperallergic
+* [Peoplekeeper judges your friends so you don't have to](https://www.engadget.com/2015/01/20/peoplekeeper-app-launch/), Engadget
+* [The pplkpr App Wants To Tell You Which Friends Are Better To Hang With](https://techcrunch.com/2015/01/19/pplkpr/), Techcrunch
+* [pplkpr – App to analyze, manage and optimize your social life](http://www.creativeapplications.net/i-os/pplkpr-app-to-analyze-manage-and-optimize-your-social-life/), Creative Applications
+* [The Death of Tinder](http://animalnewyork.com/2015/death-tinder-artists-build-dating-app-monitors-irl-interaction-matches/), Animal New York
+* [Having a Hard Time Being a Human? This App Manages Friendships for you](https://www.wired.com/2015/01/hard-time-human-app-manages-friendships/), Wired
+* [This App Wants To Help You Get Rid Of People Who Stress You Out](https://www.fastcodesign.com/3041326/this-app-wants-to-control-your-social-life), Fast Co Design
+* [This app can tell if you actually like your friends](http://fortune.com/2015/07/09/friends-app/), Fortune
+* [This app knows who stresses you out the most](https://www.cnbc.com/2015/07/09/this-app-knows-who-stresses-you-out-the-most.html), CNBC
+* [Watch an Experiment That Turns People's Hands Into Creepy Visuals](https://www.wired.com/2015/01/watch-code-warp-peoples-hands-trippy-visuals/), Wired
+
+### 2014
+
+* [Sharing Faces – Seeing yourself reflected in the image of others](http://www.creativeapplications.net/openframeworks/sharing-faces-seeing-yourself-reflected-in-the-image-of-others/), Creative Applications
+* [Artist Kyle McDonald builds a video mirror with a thousand faces](https://www.theverge.com/2014/8/28/6077967/artist-kyle-mcdonald-builds-a-video-mirror-with-a-thousand-faces), The Verge
+* [A Digital Mirror That Swaps Your Face With a Stranger's](https://www.wired.com/2014/09/mcdonald-digital-mirror/), Wired
+* [‘Sharing Faces’ Mirror Matches Your Expression with Distant Person](https://www.psfk.com/2014/11/sharing-faces-mirror-art-computer-science.html), PSFK
+* [Explore the Star-Crossesd Spotify Users Listening to Songs In Sync](http://gizmodo.com/explore-the-star-crossesd-spotify-users-listening-to-so-1624926571), Gizmodo
+* [Spotify's resident media artist program unlocks the power and beauty of data](https://www.engadget.com/2014/08/21/spotifys-resident-media-artist/), Engadget
+* [Spotify's 'Serendipity' map shows when two people played the same song at the exact same time](https://www.theverge.com/2014/8/21/6050893/spotify-serendipity-map-shows-when-two-people-play-the-same-song-at-the-same-time), The Verge
+* [Spotify’s mesmerizing new map shows that music can be social again](https://qz.com/253201/spotifys-mesmerizing-new-map-shows-that-music-can-be-social-again/), Quartz
+* [Who Pays Artists? (And Who Doesn't)](http://animalnewyork.com/2014/pays-artists-doesnt/), Animal New York
+* [This Real-Time Installation Of Social Media Feeds Is Insane](http://gizmodo.com/this-real-time-installation-of-social-media-feeds-is-in-1557137056), Gizmodo
+* [Experience What It’s Like To Be Inside Someone Else’s Social Media Feed](https://www.psfk.com/2014/04/immersive-social-media-feed.html), PSFK
+
+### 2013
 
 ### 2012
 
@@ -210,9 +303,14 @@
 
 ## Performance
 
+### 2015
+
+* [Transcranial](http://www.creativeapplications.net/can_labs/transcranial/) with Klaus Obermaier and Daito Manabe, at Scopitone Festival. Nantes, France.
+* [Transcranial](http://www.creativeapplications.net/can_labs/transcranial/) with Klaus Obermaier and Daito Manabe, at STRP Festival. Eindhoven, Netherlands.
+
 ### 2014
 
-* [Transcranial](http://www.creativeapplications.net/can_labs/transcranial/) with Klaus Obermaier and Daito Manabe, at Resonate Festival.
+* [Transcranial](http://www.creativeapplications.net/can_labs/transcranial/) with Klaus Obermaier and Daito Manabe, at Resonate Festival. Belgrade, Serbia.
 
 ### 2010
 
@@ -231,14 +329,16 @@
 
 ## Publications
 
-* [When Art, Apple and the Secret Service Collide: ‘People Staring at Computers’](www.wired.com/threatlevel/2012/07/people-staring-at-computers/all/), wired.com (2012)
-* [The Vibrobyte: A Haptic Interface for Co-Located Performance](http://kylemcdonald.net/vibrobyte/nime-vibrobyte-6p.pdf), McDonald K, Kouttron D, Bahn C, Braasch J & Oliveros P (New Interfaces for Musical Expression 2009)
+* [When Art, Apple and the Secret Service Collide: ‘People Staring at Computers’](www.wired.com/threatlevel/2012/07/people-staring-at-computers/all/), Wired (2012)
+* [The Vibrobyte: A Haptic Interface for Co-Located Performance](http://kylemcdonald.net/vibrobyte/nime-vibrobyte-6p.pdf), with, Kouttron D, Bahn C, Braasch J & Oliveros P (New Interfaces for Musical Expression 2009)
 * Language sounds like natural physical events, Changizi MA, McDonald K & Counterman E (under review)
 * Ecological Warnings, Changizi MA, Brucksch M, Kotecha R, McDonald K & Rio K (under review) 
 
 ## Teaching and Education
 
-* Co-teaching Appropriating Interaction Technologies at ITP, NYU (2013, 2014) with Lauren McCarthy
+* Teaching Computer vision for JavaScript at ITP, NYU (2016).
+* Teaching Computer vision for openFrameworks at ITP, NYU (2016).
+* Co-teaching Appropriating Interaction Technologies at ITP, NYU (2013, 2014, 2016) with Lauren McCarthy
 * Co-teaching Glitch at ITP, NYU (2012) with Jeremiah Johnson
 * Teaching Appropriating New Technologies at ITP, NYU (2012)
 * Co-teaching 3d Scanning and Visualization at ITP, NYU (2011, 2012) with Zach Lieberman
@@ -249,6 +349,7 @@
 
 ## Recognition
 
+* [Honorary Mention](http://prix2016.aec.at/prixwinner/19591/) from Prix Ars Electronica for _Exhausting a Crowd_ (2016)
 * Nominated for the [Designs of the Year Digital award 2012](http://www.designsoftheyear.com/2012/01/31/face-substitution-new-york-usa-arturo-castro-and-kyle-mcdonald/) for _Face Substitution_
 * [Jury Selection](http://www.j-mediaarts.jp/dl/awards/jury/en/1.pdf) from Japan Media Arts Festival for _People Staring at Computers_ (2012)
 * [Honorary Mention](http://prix2012.aec.at/prixwinner/6037/) from Prix Ars Electronica for _People Staring at Computers_ (2012)
